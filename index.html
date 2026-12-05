@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090812">
+  <meta name="description" content="KAGEVERSE — discover anime, Hollywood, Bollywood and world cinema with authorized download links.">
+  <title>KAGEVERSE — One Universe. Infinite Stories.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">K</span><span>KAGE<span class="brand-light">VERSE</span></span></a>
+  <nav><a href="#discover">Discover</a><a href="#categories">Categories</a><a href="#about">About</a></nav>
+  <a class="top-link" href="#discover">Explore titles ↗</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="pulse"></span> YOUR CINEMA MULTIVERSE</div>
+      <h1>ONE UNIVERSE.<br><em>INFINITE STORIES.</em></h1>
+      <p>Discover anime, Hollywood, Bollywood and world cinema. Find trailers, movie details and official download sources in one place.</p>
+      <a class="btn primary" href="#discover">Explore movies <span>→</span></a>
+      <div class="hero-note">✦ Curated discovery <span>·</span> Authorized download sources</div>
+    </div>
+    <div class="hero-visual" aria-label="Abstract cinematic artwork">
+      <div class="planet"></div><div class="moon"></div><div class="hero-kanji">影</div>
+      <div class="visual-caption"><small>THE KAGEVERSE INDEX</small><b>ENTER THE UNKNOWN</b></div>
+    </div>
+  </section>
+
+  <div class="ticker">ANIME <i>✦</i> HOLLYWOOD <i>✦</i> BOLLYWOOD <i>✦</i> WORLD CINEMA <i>✦</i> DOCUMENTARIES <i>✦</i></div>
+
+  <section class="section" id="discover">
+    <div class="section-head">
+      <div><div class="eyebrow">THE LIBRARY</div><h2>Find your <em>next story.</em></h2></div>
+      <p>Search the catalogue, choose a category and open a title for its details and authorized sources.</p>
+    </div>
+    <div class="toolbar">
+      <label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search titles, genres, years…"><kbd>/</kbd></label>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="All">All</button>
+        <button class="filter" data-filter="Anime">Anime</button>
+        <button class="filter" data-filter="Hollywood">Hollywood</button>
+        <button class="filter" data-filter="Bollywood">Bollywood</button>
+        <button class="filter" data-filter="World">World cinema</button>
+      </div>
+    </div>
+    <div class="result-line"><span id="result-count">12 TITLES</span><span>DISCOVER SOMETHING GREAT</span></div>
+    <div class="movie-grid" id="movie-grid"></div>
+    <div class="empty" id="empty" hidden>No titles match. Try another search.</div>
+  </section>
+
+  <section class="section" id="categories">
+    <div class="section-head"><div><div class="eyebrow">PICK A MOOD</div><h2>Explore by <em>universe.</em></h2></div></div>
+    <div class="category-grid">
+      <button class="category anime" data-jump="Anime"><span>影</span><small>01 / ANIMATION</small><b>Anime<br>Universe</b><i>↗</i></button>
+      <button class="category hollywood" data-jump="Hollywood"><span>✦</span><small>02 / BLOCKBUSTERS</small><b>Hollywood<br>Spotlight</b><i>↗</i></button>
+      <button class="category bollywood" data-jump="Bollywood"><span>✺</span><small>03 / INDIAN CINEMA</small><b>Bollywood<br>Stories</b><i>↗</i></button>
+      <button class="category world" data-jump="World"><span>◎</span><small>04 / BEYOND BORDERS</small><b>World<br>Cinema</b><i>↗</i></button>
+    </div>
+  </section>
+
+  <section class="section about" id="about">
+    <div class="eyebrow">A NOTE FROM KAGEVERSE</div>
+    <h2>Discover freely.<br><em>Download responsibly.</em></h2>
+    <p>KAGEVERSE is a movie-discovery catalogue. Download buttons are provided only for public-domain titles or sources that explicitly authorize downloads. For other movies, use the official trailer and distributor/platform pages. Availability varies by country.</p>
+  </section>
+</main>
+
+<footer>
+  <a class="brand" href="#"><span class="brand-mark">K</span><span>KAGE<span class="brand-light">VERSE</span></span></a>
+  <p>Discover boldly. Download responsibly.</p>
+  <small>© 2026 KAGEVERSE · Independent discovery project</small>
+</footer>
+
+<div class="modal-backdrop" id="modal" hidden>
+  <article class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="close" id="close" aria-label="Close">×</button>
+    <div class="modal-poster" id="modal-poster"><span id="modal-symbol">影</span></div>
+    <div class="modal-body">
+      <div class="eyebrow" id="modal-category">ANIME</div>
+      <h2 id="modal-title">Movie title</h2>
+      <div class="modal-meta" id="modal-meta"></div>
+      <p id="modal-description"></p>
+      <div class="modal-actions">
+        <a class="btn primary" id="trailer" href="#" target="_blank" rel="noopener">Watch trailer ↗</a>
+        <a class="btn secondary" id="download" href="#" target="_blank" rel="noopener">Official download ↗</a>
+      </div>
+      <small class="legal-note" id="legal-note"></small>
+    </div>
+  </article>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
