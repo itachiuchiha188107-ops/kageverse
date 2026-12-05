@@ -26,5 +26,10 @@ grid.addEventListener("click",e=>{const c=e.target.closest(".movie-card");if(c)o
 grid.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList.contains("movie-card")){e.preventDefault();openMovie(e.target.dataset.id)}});
 function closeModal(){modal.hidden=true;document.body.style.overflow=""}
 document.getElementById("close").addEventListener("click",closeModal);modal.addEventListener("click",e=>{if(e.target===modal)closeModal()});document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal();if(e.key==="/"&&document.activeElement!==search){e.preventDefault();search.focus()}});
-document.getElementById("menu-toggle").addEventListener("click",()=>document.querySelector(".topbar").classList.toggle("menu-open"));
+
+if (menuToggle) {
+  menuToggle.addEventListener("click", () => {
+    document.querySelector(".topbar").classList.toggle("menu-open");
+  });
+}
 render();
